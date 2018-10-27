@@ -5,7 +5,7 @@
 
 * [[Install from Source]]
 * [[Install from Zip|Addon-Installation-and-Uninstallation]]
-* [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-OpenFLIP-Simulation]]
+* [[Creating Your First OpenFLIP Simulation|Creating-Your-First-OpenFLIP-Simulation]]
 * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 * [[Scene Troubleshooting|Scene-Troubleshooting]]
 * [[Example Scene Descriptions|Example-Scene-Descriptions]]
