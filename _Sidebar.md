@@ -3,12 +3,13 @@
 
 #### Guides and Info
 
-- [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
-- [[Creating Your First OpenFLIP Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]
-- [[Frequently Asked Questions|Frequently-Asked-Questions]]
-- [[Scene Troubleshooting|Scene-Troubleshooting]]
-- [[Example Scene Descriptions|Example-Scene-Descriptions]]
-- [[Video Tutorial Series|Video-Learning-Series]]
+* [[Install from Source]]
+* [[Install from Zip|Addon-Installation-and-Uninstallation]]
+* [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]
+* [[Frequently Asked Questions|Frequently-Asked-Questions]]
+* [[Scene Troubleshooting|Scene-Troubleshooting]]
+* [[Example Scene Descriptions|Example-Scene-Descriptions]]
+* [[Video Tutorial Series|Video-Learning-Series]]
 
 #### Technical Support
 
