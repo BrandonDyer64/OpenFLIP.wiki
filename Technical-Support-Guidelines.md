@@ -4,7 +4,7 @@ The purpose of these guidelines is to streamline the process of reporting bugs/i
 
 ### Reporting Bugs and Issues
 
-Have you found an issue or bug within the **OpenFLIP** addon? We would love to hear about it, so that the bug can be fixed and handled correctly. Bug report submissions will only be accepted through the [Blender Market messaging system](https://blendermarket.com/products/flipfluids) or through the [GitHub Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues). 
+Have you found an issue or bug within the **OpenFLIP** addon? We would love to hear about it, so that the bug can be fixed and handled correctly. Bug report submissions will only be accepted through the [Blender Market messaging system](https://blendermarket.com/products/flipfluids) or through the [GitHub Issue Tracker](https://github.com/rlguy/Blender-OpenFLIP/issues). 
 
 Before submitting a bug report, please read the **[[Guidelines for Reporting Bugs and Issues Document|Guidelines-for-Reporting-Bugs-and-Issues]]**.
 
@@ -26,4 +26,4 @@ Before making a feature request, please read the **[[Guidelines for Feature Requ
 
 Do you have any questions or comments about the **OpenFLIP** addon? Do not hesitate to let us know! You may submit any questions or comments to us through the [Blender Market messaging system](https://blendermarket.com/products/flipfluids) or by email at **flip.fluids[at]gmail.com**. 
 
-Before submitting a question, check out our **[[Frequently Asked Questions|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Frequently-Asked-Questions]]** page - your question may already be answered.
+Before submitting a question, check out our **[[Frequently Asked Questions|https://github.com/rlguy/Blender-OpenFLIP/wiki/Frequently-Asked-Questions]]** page - your question may already be answered.

@@ -4,11 +4,11 @@ At this moment, the Blender Python API does not offer a simple method to send mo
 
 > The feature works by having the simulator export speed vector data for each vertex of the mesh. In the addon, a shapekey is added to the next frame of the fluid using the exported vector data so that the mesh can _transform_ into the shape of the next frame and this is what Cycles uses to render motion blur for the fluid surface.
 
-Discussion regarding motion blur support can be found in this issue: [#87](https://github.com/rlguy/Blender-FLIP-Fluids/issues/87)
+Discussion regarding motion blur support can be found in this issue: [#87](https://github.com/rlguy/Blender-OpenFLIP/issues/87)
 
 ### Fluid Surface Motion Blur
 
-Motion blur rendering for the fluid surface is supported. See the [[Surface Settings|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Domain-Surface-Settings#parameters]] Documentation for how to enable motion blur vector generation. See the [[Display Setting|Domain-Display-Settings#surface-display-settings]] documentation for how to render the fluid surface motion blur.
+Motion blur rendering for the fluid surface is supported. See the [[Surface Settings|https://github.com/rlguy/Blender-OpenFLIP/wiki/Domain-Surface-Settings#parameters]] Documentation for how to enable motion blur vector generation. See the [[Display Setting|Domain-Display-Settings#surface-display-settings]] documentation for how to render the fluid surface motion blur.
 
 Rendering with motion blur enabled creates a large amount of data in the Blender viewport. The Blender viewport can be unstable when handling a large amount of data and can cause errors when rendering with Cycles. It is recommended to close the viewport while rendering in Cycles using this workaround: [[Scene Troubleshooting: Blender often crashes suddenly or does not apply transforms while rendering|Scene-Troubleshooting#blender-often-crashes-suddenly-or-does-not-apply-transforms-while-rendering]].
 

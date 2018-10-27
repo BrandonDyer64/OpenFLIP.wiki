@@ -10,7 +10,7 @@ The following guidelines will give you some tips for how to present a feature re
 
 ### Avoid Duplicates
 
-Before making a feature request, check the [OpenFLIP Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues) on GitHub to make sure that your request does not already exist. Please check both open and closed feature requests. You may use [this filter](https://github.com/rlguy/Blender-FLIP-Fluids/issues?q=is%3Aissue+label%3Afeature+is%3Aopen) to view all feature requests that are open or closed.
+Before making a feature request, check the [OpenFLIP Issue Tracker](https://github.com/rlguy/Blender-OpenFLIP/issues) on GitHub to make sure that your request does not already exist. Please check both open and closed feature requests. You may use [this filter](https://github.com/rlguy/Blender-OpenFLIP/issues?q=is%3Aissue+label%3Afeature+is%3Aopen) to view all feature requests that are open or closed.
 
 If you are interested in a feature request that is already listed on the issue tracker, feel free to comment or react with a 'thumbs up' emoji! This will let us know what features are in demand and what we should begin to add next. 
 

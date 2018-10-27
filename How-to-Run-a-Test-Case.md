@@ -18,7 +18,7 @@ _Warning: Only one version of the **OpenFLIP** addon may be installed at a time.
 
 Select a test case simulation scene (.blend file) to run. 
 
-- Minimal 'lite' versions of the test case scenes can be downloaded from the [~test_case_scenes folder~](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/tree/master/test_case_scenes) on the GitHub project page.
+- Minimal 'lite' versions of the test case scenes can be downloaded from the [~test_case_scenes folder~](https://github.com/rlguy/Blender-OpenFLIP-Beta/tree/master/test_case_scenes) on the GitHub project page.
 - Complete test case scenes that include packed textures and that are ready to be rendered can be downloaded from the [~complete_test_case_scenes folder~](https://www.dropbox.com/sh/yg3n3ton58zhnkp/AABetTpTjBTiQLbycrAu7VxXa?dl=0) on Dropbox.
 
 Details about each test case scene can be found here: [[Test Suite Scenes|Test-Suite-Scenes]]
@@ -43,7 +43,7 @@ Open the downloaded test case scene. If the **OpenFLIP Test Suite** installed co
 
 #### Troubleshooting: I am getting an "_Unable to load library: pyfluid_" or "_blender.exe - Bad Image_ error". What do I do?
 
-Some testers have reported encountering these errors after clicking the _Run Test Case_ button. This error means that the addon was not able to load the fluid engine library. So far, 100% of these cases have been solved by reinstalling/updating graphics drivers (see issue [#6](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/issues/6)). Please let us know if this fix does not work for you.
+Some testers have reported encountering these errors after clicking the _Run Test Case_ button. This error means that the addon was not able to load the fluid engine library. So far, 100% of these cases have been solved by reinstalling/updating graphics drivers (see issue [#6](https://github.com/rlguy/Blender-OpenFLIP-Beta/issues/6)). Please let us know if this fix does not work for you.
 
 ### 4. Export test case results
 

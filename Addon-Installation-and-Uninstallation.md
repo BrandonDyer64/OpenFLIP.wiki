@@ -46,7 +46,7 @@ _Note: If you are updating the addon to a new version, Blender should be restart
 
 #### When I start a simulation, I get an "_Unable to load library: pyfluid_" or "_blender.exe - Bad Image_" error. What do I do?
 
-Some users have reported encountering these errors after clicking the _Bake_ button. This error means that the addon was not able to load the fluid engine library. So far, 100% of these cases have been solved by reinstalling/updating graphics drivers (see issue [#6](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/issues/6)). Please let us know if this fix does not work for you.
+Some users have reported encountering these errors after clicking the _Bake_ button. This error means that the addon was not able to load the fluid engine library. So far, 100% of these cases have been solved by reinstalling/updating graphics drivers (see issue [#6](https://github.com/rlguy/Blender-OpenFLIP-Beta/issues/6)). Please let us know if this fix does not work for you.
 
 #### When uninstalling the addon, I get a "_[WinError 5]_ Access is Denied" error. What do I do?
 

@@ -29,7 +29,7 @@ What areas of the application are considered valid for testing? At this moment *
 - [[Frequently Asked Questions|Frequently-Asked-Questions]]
 - [[Installing/Uninstalling the Addon|Addon-Installation-and-Uninstallation]]
 - [[Running Test Cases|How-to-Run-a-Test-Case]]
-- [[OpenFLIP Object Documentation|FLIP-Fluid-Object-Types]]
+- [[OpenFLIP Object Documentation|OpenFLIP-Object-Types]]
   - [[Domain|Domain-Object-Settings]]
   - [[Fluid|Fluid-Object-Settings]]
   - [[Obstacle|Obstacle-Object-Settings]]

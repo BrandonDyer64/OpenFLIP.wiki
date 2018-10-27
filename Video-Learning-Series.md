@@ -19,4 +19,4 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 
 ### Blender Physics
 
-Visit the <a href="http://blenderphysics.com/#filter=.FLIP-Fluids">Blender Physics Website</a> or the <a href="https://www.youtube.com/channel/UCJlVTm456gRwxt86vfGvyRg">Blender Physics YouTube Channel</a> for more **OpenFLIP** videos!
+Visit the <a href="http://blenderphysics.com/#filter=.OpenFLIP">Blender Physics Website</a> or the <a href="https://www.youtube.com/channel/UCJlVTm456gRwxt86vfGvyRg">Blender Physics YouTube Channel</a> for more **OpenFLIP** videos!

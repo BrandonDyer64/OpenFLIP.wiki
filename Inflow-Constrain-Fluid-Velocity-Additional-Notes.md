@@ -1,4 +1,4 @@
-This document details additional notes and applications for the Inflow object [[Constrain Fluid Velocity|https://github.com/rlguy/Blender-FLIP-Fluids/wiki/Inflow-Object-Settings#parameters]] parameter.
+This document details additional notes and applications for the Inflow object [[Constrain Fluid Velocity|https://github.com/rlguy/Blender-OpenFLIP/wiki/Inflow-Object-Settings#parameters]] parameter.
 
 ## What does this setting do?
 

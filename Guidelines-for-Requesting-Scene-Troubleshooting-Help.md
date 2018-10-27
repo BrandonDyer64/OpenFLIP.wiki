@@ -12,7 +12,7 @@ Before requesting help, please check the documentation for any info regarding yo
 
 The [[Scene Troubleshooting|Scene-Troubleshooting]] document lists common scene and simulation problems and details how to resolve these issues. Your issue may already be listed with an easy fix.
 
-If you are having trouble with certain simulation setting(s), take a look at the [[Settings Documentation|FLIP-Fluid-Object-Types]]. This area of documentation describes simulation settings for the [[Domain|Domain-Object-Settings]], [[Fluid|Fluid-Object-Settings]], [[Obstacle|Obstacle-Object-Settings]], [[Inflow|Inflow-Object-Settings]], and [[Outflow|Outflow-Object-Settings]] objects.
+If you are having trouble with certain simulation setting(s), take a look at the [[Settings Documentation|OpenFLIP-Object-Types]]. This area of documentation describes simulation settings for the [[Domain|Domain-Object-Settings]], [[Fluid|Fluid-Object-Settings]], [[Obstacle|Obstacle-Object-Settings]], [[Inflow|Inflow-Object-Settings]], and [[Outflow|Outflow-Object-Settings]] objects.
 
 ### Attach a .blend file
 

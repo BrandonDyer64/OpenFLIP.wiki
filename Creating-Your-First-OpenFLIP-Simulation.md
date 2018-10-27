@@ -152,4 +152,4 @@ The following image is an example of the fluid with _**Resolution**_ set to **20
 
 ***
 
-This concludes the guide on creating your first **OpenFLIP** simulation! There are many more simulation settings that can be used to customise and fine-tune the look and behaviour of your fluid. With this guide, we have barely scraped the surface! There is much more to learn, so visit the [Documentation and Wiki](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/wiki) to see more of what the **OpenFLIP** addon can do!
+This concludes the guide on creating your first **OpenFLIP** simulation! There are many more simulation settings that can be used to customise and fine-tune the look and behaviour of your fluid. With this guide, we have barely scraped the surface! There is much more to learn, so visit the [Documentation and Wiki](https://github.com/rlguy/Blender-OpenFLIP-Beta/wiki) to see more of what the **OpenFLIP** addon can do!
