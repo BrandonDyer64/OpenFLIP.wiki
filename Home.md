@@ -1,19 +1,19 @@
-Welcome to the **FLIP Fluids** Wiki! Here you will find user documentation for how to use the **FLIP Fluids** addon for Blender.
+Welcome to the **OpenFLIP** Wiki! Here you will find user documentation for how to use the **OpenFLIP** addon for Blender.
 
-## What is FLIP Fluids?
+## What is OpenFLIP?
 
-**FLIP Fluids** is a powerful liquid simulation plugin that gives you the ability to create high quality fluid effects all within [Blender](https://www.blender.org/), the free and open source 3D creation suite. Created by Ryan Guy and Dennis Fassbaender.
+**OpenFLIP** is a powerful liquid simulation plugin that gives you the ability to create high quality fluid effects all within [Blender](https://www.blender.org/), the free and open source 3D creation suite. Created by Ryan Guy and Dennis Fassbaender.
 
 The core fluid engine, a modern FLIP-based fluid solver, has been under development for over three years with over a year of development focused on tightly integrating the simulator into Blender as an addon.
 
-The **FLIP Fluids** simulator was created to improve on many aspects of Blender's internal Elbeem fluid simulation system such as speed, performance, accuracy, customizability, and user experience. We use a familiar and intuitive simulation workflow, so if you have experience with the internal fluid simulator or other fluid simulation software, you will be able to get yourself up and running with **FLIP Fluids** in no time!
+The **OpenFLIP** simulator was created to improve on many aspects of Blender's internal Elbeem fluid simulation system such as speed, performance, accuracy, customizability, and user experience. We use a familiar and intuitive simulation workflow, so if you have experience with the internal fluid simulator or other fluid simulation software, you will be able to get yourself up and running with **OpenFLIP** in no time!
 
 ## User Documentation
 
 #### Guides and Info
 
 * [[How to Install the Addon|Addon-Installation-and-Uninstallation]]
-* [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]
+* [[Creating Your First OpenFLIP Simulation|Creating-Your-First-FLIP-Fluids-Simulation]]
 * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 * [[Scene Troubleshooting|Scene-Troubleshooting]]
 * [[Example Scene Descriptions|Example-Scene-Descriptions]]
@@ -32,7 +32,7 @@ The **FLIP Fluids** simulator was created to improve on many aspects of Blender'
 
 #### Settings Documentation
 
-* [[FLIP Fluid Objects|FLIP Fluid Object Types]]
+* [[OpenFLIP Objects|OpenFLIP Object Types]]
   * [[Domain|Domain Object Settings]]
       * [[Simulation|Domain Simulation Settings]]
       * [[Cache|Domain Cache Settings]]

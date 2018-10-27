@@ -1,4 +1,4 @@
-**Inflow** objects are emit fluid into the domain continuously. Inflow objects must be Blender mesh objects and must be [[Manifold|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. If the mesh object is animated, the mesh must not change topology between frames. This means that the mesh vertices are always connected to the same neighbouring vertices.
+**Inflow** objects are emit fluid into the domain continuously. Inflow objects must be Blender mesh objects and must be [[Manifold|Manifold-Meshes]] in order to work correctly and predictably within the OpenFLIP simulator. If the mesh object is animated, the mesh must not change topology between frames. This means that the mesh vertices are always connected to the same neighbouring vertices.
 
 Parameters
 ---

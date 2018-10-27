@@ -1,4 +1,4 @@
-This page lists the different FLIP fluid object types.
+This page lists the different OpenFLIP object types.
 
 Object Types
 ---

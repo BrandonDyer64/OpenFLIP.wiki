@@ -1,10 +1,10 @@
-In this video learning series, Dennis Fassbaender will teach you how to use the **FLIP Fluids** addon for Blender!
+In this video learning series, Dennis Fassbaender will teach you how to use the **OpenFLIP** addon for Blender!
 
 ### Episodes
 
 <table>
 <tr>
-<td width="45%"><a href="https://youtu.be/Gg2-cDs6qYk"><b>Episode One: Get Started</b></a></td><td>Learn the basics! How to install the addon and use <b>FLIP Fluid</b> objects to create simple simulations.</td>
+<td width="45%"><a href="https://youtu.be/Gg2-cDs6qYk"><b>Episode One: Get Started</b></a></td><td>Learn the basics! How to install the addon and use <b>OpenFLIP</b> objects to create simple simulations.</td>
 </tr>
 <tr>
 <td width="45%"><a href="https://youtu.be/RknFvqTlMJQ"><b>Episode Two: Create a Magic Scene</b></a></td><td>In this episode you will learn about using rigid body obstacles and how to make a very magical glowing whitewater effect!</td>
@@ -19,4 +19,4 @@ In this video learning series, Dennis Fassbaender will teach you how to use the 
 
 ### Blender Physics
 
-Visit the <a href="http://blenderphysics.com/#filter=.FLIP-Fluids">Blender Physics Website</a> or the <a href="https://www.youtube.com/channel/UCJlVTm456gRwxt86vfGvyRg">Blender Physics YouTube Channel</a> for more **FLIP Fluids** videos!
+Visit the <a href="http://blenderphysics.com/#filter=.FLIP-Fluids">Blender Physics Website</a> or the <a href="https://www.youtube.com/channel/UCJlVTm456gRwxt86vfGvyRg">Blender Physics YouTube Channel</a> for more **OpenFLIP** videos!

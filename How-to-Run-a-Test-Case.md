@@ -1,4 +1,4 @@
-Once you receive an invite to the FLIP Fluids beta, you will be required to run a successful test case before you receive a full version of the **FLIP Fluids Beta** addon for testing. Running a test case involves running a pre-defined fluid simulation scene and submitting your test case results to the GitHub page. The time required to run a test case simulation ranges from a few minutes to many hours depending on your computer specs and which test scene and resolution (level of simulation detail) that you choose.
+Once you receive an invite to the OpenFLIP beta, you will be required to run a successful test case before you receive a full version of the **OpenFLIP Beta** addon for testing. Running a test case involves running a pre-defined fluid simulation scene and submitting your test case results to the GitHub page. The time required to run a test case simulation ranges from a few minutes to many hours depending on your computer specs and which test scene and resolution (level of simulation detail) that you choose.
 
 Running test cases will help us diagnose hardware compatibility issues and make sure that the simulator is running correctly on your computer. Running test cases will also help us improve and optimize the fluid engine to run better on hardware similar to your system. If you are able, please try to run as many of the test cases as you can.
 
@@ -6,13 +6,13 @@ Running test cases will help us diagnose hardware compatibility issues and make 
 
 This guide will detail how to run and submit a test case.
 
-### 1. Download and install the **_FLIP Fluids Test Suite_** addon
+### 1. Download and install the **_OpenFLIP Test Suite_** addon
 
-The **FLIP Fluid Test Suite** is a specialized version of the addon that will help you run pre-defined simulation scenes and export test case results. Your beta invitation email should include a link to the test suite download.
+The **OpenFLIP Test Suite** is a specialized version of the addon that will help you run pre-defined simulation scenes and export test case results. Your beta invitation email should include a link to the test suite download.
 
 [[How to Install/Uninstall the Addon|Addon-Installation-and-Uninstallation]]
 
-_Warning: Only one version of the **FLIP Fluids** addon may be installed at a time. If you currently have another **FLIP Fluids** addon installed, it must first be uninstalled. This includes full beta versions of the addon._
+_Warning: Only one version of the **OpenFLIP** addon may be installed at a time. If you currently have another **OpenFLIP** addon installed, it must first be uninstalled. This includes full beta versions of the addon._
 
 ### 2. Download a test case scene
 
@@ -25,7 +25,7 @@ Details about each test case scene can be found here: [[Test Suite Scenes|Test-S
 
 ### 3. Open and run a test case scene
 
-Open the downloaded test case scene. If the **FLIP Fluids Test Suite** installed correctly, you should see the test case panel on the right side of the screen under the _Blender Physics Properties_ menu.
+Open the downloaded test case scene. If the **OpenFLIP Test Suite** installed correctly, you should see the test case panel on the right side of the screen under the _Blender Physics Properties_ menu.
 
 <table>
 <tr>
@@ -63,7 +63,7 @@ The previous simulation step may have finished to completion, or the simulator m
 
 ### 5. Submit your test case results
 
-Test case results are to be submitted to the [**FLIP Fluids** issues page](../issues).
+Test case results are to be submitted to the [**OpenFLIP** issues page](../issues).
 1. Log in to your GitHub account and navigate to the [issues page](../issues).
 2. Click the **New issue** button to begin creating an issue.
 3. Title the issue **[Test Case Results] your_github_username**. For example if your GitHub username is _rlguy_, the issue will be titled: **[Test Case Results] rlguy**
@@ -76,7 +76,7 @@ You may view an example results issue here: [[Test Case Results] FLIPFluidsBetaT
 
 #### _What happens if my test case simulation ran successfully?_
 
-If we determine that your test case ran successfully or without fatal errors, you will receive a build of the **FLIP Fluids Beta** addon. The build will be located in your password protected Dropbox folder that you received in your beta invite.
+If we determine that your test case ran successfully or without fatal errors, you will receive a build of the **OpenFLIP Beta** addon. The build will be located in your password protected Dropbox folder that you received in your beta invite.
 
 #### _What happens if my test case simulation failed?_
 

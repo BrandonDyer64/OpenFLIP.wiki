@@ -3,13 +3,13 @@ The purpose of this page is to provide responses to questions that we are freque
 - [Do you plan to support Blender 2.8?](Frequently-Asked-Questions#do-you-plan-to-support-blender-28)
 - [Are future version updates free?](Frequently-Asked-Questions#are-future-version-updates-free)
 - [Can I use the addon for commercial purposes?](Frequently-Asked-Questions#can-i-use-the-addon-for-commercial-purposes)
-- [How is the FLIP Fluids addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
-- [Is the FLIP Fluids addon supported on Mac OS X and Linux?](Frequently-Asked-Questions#is-the-flip-fluids-addon-supported-on-mac-os-x-and-linux)
+- [How is the OpenFLIP addon licensed?](Frequently-Asked-Questions#how-is-the-flip-fluids-addon-licensed)
+- [Is the OpenFLIP addon supported on Mac OS X and Linux?](Frequently-Asked-Questions#is-the-flip-fluids-addon-supported-on-mac-os-x-and-linux)
 - [How can I tell if the simulator is working in the Demo?](Frequently-Asked-Questions#how-can-i-tell-if-the-simulator-is-working-in-the-demo)
 - [Can the fluid simulation push around rigid body objects?](Frequently-Asked-Questions#can-the-flip-fluids-simulator-push-around-rigid-body-objects)
-- [Does the FLIP Fluids simulator support Blender forces and force fields?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
+- [Does the OpenFLIP simulator support Blender forces and force fields?](Frequently-Asked-Questions#does-the-flip-fluids-simulator-support-blender-forces-and-force-fields)
 - [My CPU is running under 100% usage while simulating. Is this normal?](Frequently-Asked-Questions#my-cpu-is-running-under-100-usage-while-simulating-is-this-normal)
-- [Is the FLIP Fluids simulator GPU accelerated?](Frequently-Asked-Questions#is-the-flip-fluids-simulator-gpu-accelerated)
+- [Is the OpenFLIP simulator GPU accelerated?](Frequently-Asked-Questions#is-the-flip-fluids-simulator-gpu-accelerated)
 
 ***
 
@@ -33,9 +33,9 @@ Yes! Everything that you create with the addon is completely owned by you. There
 
 ***
 
-### How is the FLIP Fluids addon licensed?
+### How is the OpenFLIP addon licensed?
 
-The FLIP Fluids addon and content uses multiple licenses: **GPL**, **MIT**, and **Standard Royalty Free**. In general:
+The OpenFLIP addon and content uses multiple licenses: **GPL**, **MIT**, and **Standard Royalty Free**. In general:
 
 - The Blender addon code is licensed under the **GPL**.
 - The fluid engine is licensed under the **MIT license**.
@@ -44,11 +44,11 @@ Source code files will state their license at the top of the file. Assets will i
 
 ***
 
-### Is the FLIP Fluids addon supported on Mac OS X and Linux?
+### Is the OpenFLIP addon supported on Mac OS X and Linux?
 
 At this moment, support for Mac OS X and Linux is experimental. This means that the addon has not yet undergone extensive testing on OS X and Linux operating systems. For the current status of Mac OS X and Linux support, see this [[document|Operating-System-Support]].
 
-If you are planning to purchase the addon for use on OS X or Linux we first **highly recommend** trying the [[FLIP Fluids Demo|FLIP-Fluids-Demo-Addon]] to test if the simulator will work on your system.
+If you are planning to purchase the addon for use on OS X or Linux we first **highly recommend** trying the [[OpenFLIP Demo|FLIP-Fluids-Demo-Addon]] to test if the simulator will work on your system.
 
 ***
 
@@ -58,13 +58,13 @@ If you are able to begin baking a simulation and can view the simulation meshes,
 
 ***
 
-### Can the FLIP Fluids simulator push around rigid body objects?
+### Can the OpenFLIP simulator push around rigid body objects?
 
 The fluid simulator is not able to affect the motion of rigid body objects. Obstacle objects can push around the fluid, but fluid is not able to push around obstacles. This is because there is not a way to communicate fluid forces with Blender's rigid body simulator.
 
 ***
 
-### Does the FLIP Fluids simulator support Blender forces and force fields?
+### Does the OpenFLIP simulator support Blender forces and force fields?
 
 At the moment, the simulator does not support Blender forces or force fields. However, this is a popular feature request and we do plan to add this in a future update! See the feature request here: [#269](https://github.com/rlguy/Blender-FLIP-Fluids/issues/269).
 
@@ -76,10 +76,10 @@ Yes, it is normal for your CPU to run under 100% usage on average. CPU usage may
 
 - Fluid simulation is very memory heavy problem and memory access is slow compared to how fast your CPU is. In the simulator, there are many threads accessing large amounts of memory at the same time. The CPU threads must occasionally stop calculations and wait for data to be fetched from memory and this is what commonly causes decreased CPU usage in the simulator. 
 - Some calculations in the simulator are not able to be multithreaded efficiently and must be run on a single core. These sections of calculations create a bottleneck which lowers average CPU usage.
-- The simulator may be running with too many threads enabled. It is possible that simulations could slow down from the overhead of running more threads than the simulator can handle efficiently. Some users with certain hardware (e.g. Intel Xeon CPU) may benefit from simulating with less threads enabled. You may experiment by changing the number of enabled threads in the [FLIP Fluid Advanced Settings](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/wiki/Domain-Advanced-Settings). Try using half the number of threads and test whether you experience a speed-up in baking times.
+- The simulator may be running with too many threads enabled. It is possible that simulations could slow down from the overhead of running more threads than the simulator can handle efficiently. Some users with certain hardware (e.g. Intel Xeon CPU) may benefit from simulating with less threads enabled. You may experiment by changing the number of enabled threads in the [OpenFLIP Advanced Settings](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/wiki/Domain-Advanced-Settings). Try using half the number of threads and test whether you experience a speed-up in baking times.
 
 ***
 
-### Is the FLIP Fluids simulator GPU accelerated?
+### Is the OpenFLIP simulator GPU accelerated?
 
-The FLIP Fluids simulator is not GPU accelerated. As of addon version 1.0.4, GPU acceleration features using OpenCL have been removed and all GPU methods have been entirely replaced with higher performance CPU methods.
+The OpenFLIP simulator is not GPU accelerated. As of addon version 1.0.4, GPU acceleration features using OpenCL have been removed and all GPU methods have been entirely replaced with higher performance CPU methods.

@@ -1,4 +1,4 @@
-On this page you will find details about the different test case scenes that can be run with the **FLIP Fluids Test Suite** addon. To gain access to the test suite addon, you will first need to have received a [[Beta Invite|How-to-Request-a-Beta-Invite]].
+On this page you will find details about the different test case scenes that can be run with the **OpenFLIP Test Suite** addon. To gain access to the test suite addon, you will first need to have received a [[Beta Invite|How-to-Request-a-Beta-Invite]].
 
 ## Cascading Water Feature
 

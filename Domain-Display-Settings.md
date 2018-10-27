@@ -1,4 +1,4 @@
-This page documents the domain settings for the 'FLIP Fluid Display Settings' panel.
+This page documents the domain settings for the 'OpenFLIP Display Settings' panel.
 
 Parameters
 ---

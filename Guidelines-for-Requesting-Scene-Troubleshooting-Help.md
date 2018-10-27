@@ -1,4 +1,4 @@
-This document will detail guidelines on how to request help with troubleshooting simulation and scene issues in the **FLIP Fluids** addon. We can only support versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids). Contact us for support with scene troubleshooting if you are having trouble with a simulation setup, need guidance on simulation settings, or require advice on how to execute an idea. 
+This document will detail guidelines on how to request help with troubleshooting simulation and scene issues in the **OpenFLIP** addon. We can only support versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids). Contact us for support with scene troubleshooting if you are having trouble with a simulation setup, need guidance on simulation settings, or require advice on how to execute an idea. 
 
 To get support for scene troubleshooting issues, you must contact us through the Blender Market messaging system. If you think that your scene issue is actually a bug, please [[submit a bug report|Guidelines-for-Reporting-Bugs-and-Issues]].
 
@@ -33,7 +33,7 @@ To receive help with a scene or simulation, you **must** attach a .blend file. D
 When submitting a request for help, you must _**always**_ provide the following information:
 
 - **Blender Version:**
-- **FLIP Fluids Version:**
+- **OpenFLIP Version:**
 - **Operating System:**
 - **CPU:**
 - **GFX:**
@@ -42,7 +42,7 @@ When submitting a request for help, you must _**always**_ provide the following 
 example:
 
 - **Blender Version:** Blender 2.79
-- **FLIP Fluids Version:** 1.0.4
+- **OpenFLIP Version:** 1.0.4
 - **Operating System:** Windows 10
 - **CPU:** Intel i7-7700 @ 3.60GHz
 - **GFX:** GTX 1080, 8GB

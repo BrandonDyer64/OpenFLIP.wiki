@@ -1,4 +1,4 @@
-This page will provide information, instructions, and resources on how to be a part of the **FLIP Fluids** beta testing team!
+This page will provide information, instructions, and resources on how to be a part of the **OpenFLIP** beta testing team!
 
 The beta testing phase will begin on **February 13th**! The first wave of invites have already been sent out. The second wave of invites will be sent out on February 22nd by 10:00am (GMT -8).
 
@@ -6,16 +6,16 @@ The beta testing phase will begin on **February 13th**! The first wave of invite
 <a href="https://www.youtube.com/watch?v=5s7L3ruVaXk"><img src="http://rlguy.com/blender_flip_fluids/images/call_for_beta_testers_youtube.png" width="600px"></a>
 </p>
 
-### How do I become a _FLIP Fluids_ beta tester?
+### How do I become a _OpenFLIP_ beta tester?
 
-To become a part of the **FLIP Fluids** beta, you will need to:
+To become a part of the **OpenFLIP** beta, you will need to:
 
-1. ~~[[Request a Beta Invite|How-to-Request-a-Beta-Invite]]~~: Only a limited number of testing slots are available. To become a participant of the FLIP Fluids beta, you will need to receive an invite. **_NOTE: Applications are now closed._**
-2. [[Run a Test Case|How-to-Run-a-Test-Case]]: After receiving an invite, you will be required to run a test case before you receive a full version of the FLIP Fluids Beta addon for testing. A test case involves running a pre-defined simulation and will let us know that the simulator is running correctly on your computer.
+1. ~~[[Request a Beta Invite|How-to-Request-a-Beta-Invite]]~~: Only a limited number of testing slots are available. To become a participant of the OpenFLIP beta, you will need to receive an invite. **_NOTE: Applications are now closed._**
+2. [[Run a Test Case|How-to-Run-a-Test-Case]]: After receiving an invite, you will be required to run a test case before you receive a full version of the OpenFLIP Beta addon for testing. A test case involves running a pre-defined simulation and will let us know that the simulator is running correctly on your computer.
 
 ### Resources for Beta Testers
 
-Once you have received a beta invite and have successfully ran a test case, you will be free to use and test the **FLIP Fluids** addon however you like. This section will include helpful resources and guides for how to use and test the addon.
+Once you have received a beta invite and have successfully ran a test case, you will be free to use and test the **OpenFLIP** addon however you like. This section will include helpful resources and guides for how to use and test the addon.
 
 #### Testing Scope
 
@@ -29,7 +29,7 @@ What areas of the application are considered valid for testing? At this moment *
 - [[Frequently Asked Questions|Frequently-Asked-Questions]]
 - [[Installing/Uninstalling the Addon|Addon-Installation-and-Uninstallation]]
 - [[Running Test Cases|How-to-Run-a-Test-Case]]
-- [[FLIP Fluids Object Documentation|FLIP-Fluid-Object-Types]]
+- [[OpenFLIP Object Documentation|FLIP-Fluid-Object-Types]]
   - [[Domain|Domain-Object-Settings]]
   - [[Fluid|Fluid-Object-Settings]]
   - [[Obstacle|Obstacle-Object-Settings]]

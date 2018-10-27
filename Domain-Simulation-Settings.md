@@ -1,4 +1,4 @@
-This page documents the domain settings for the 'FLIP Fluid Simulation' panel.
+This page documents the domain settings for the 'OpenFLIP Simulation' panel.
 
 Parameters
 ---

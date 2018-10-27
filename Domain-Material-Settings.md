@@ -1,4 +1,4 @@
-This page documents the domain settings for the 'FLIP Fluid Materials' panel.
+This page documents the domain settings for the 'OpenFLIP Materials' panel.
 
 Parameters
 ---

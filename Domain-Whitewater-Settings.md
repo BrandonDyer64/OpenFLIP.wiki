@@ -1,4 +1,4 @@
-This page documents the domain settings for the 'FLIP Fluid Whitewater' panel.
+This page documents the domain settings for the 'OpenFLIP Whitewater' panel.
 
 Parameters
 ---

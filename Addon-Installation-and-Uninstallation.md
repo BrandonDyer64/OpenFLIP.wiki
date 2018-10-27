@@ -1,19 +1,19 @@
 ## Installing the Addon
 
-These instructions will detail how to install the [Blender Market](https://www.blendermarket.com/products/flipfluids) version of the FLIP Fluids addon. The latest version of the FLIP Fluids installation file can be found in the _Orders_ section of your Blender Market account.
+These instructions will detail how to install the [Blender Market](https://www.blendermarket.com/products/flipfluids) version of the OpenFLIP addon. The latest version of the OpenFLIP installation file can be found in the _Orders_ section of your Blender Market account.
 
 Only one version of the addon should be installed at a time. If you are updating the addon to a new version, the previous version must be first [[uninstalled|Addon-Installation-and-Uninstallation#uninstalling-the-addon]].
 
-The easiest way to install the FLIP Fluids addon is to do so through directly through Blender:
+The easiest way to install the OpenFLIP addon is to do so through directly through Blender:
 
 1. Open the _Blender User Preferences_ menu and select the _Add-ons_ tab (**_File > User Preferences > Add-ons_**)
-2. Click the **_Install Add-on from File..._** button at the bottom of the _Add-ons_ menu. This will open a file menu where you can select the FLIP Fluids addon file. If your browser automatically extracts .zip files, you will need to re-compress the addon folder before installing.
+2. Click the **_Install Add-on from File..._** button at the bottom of the _Add-ons_ menu. This will open a file menu where you can select the OpenFLIP addon file. If your browser automatically extracts .zip files, you will need to re-compress the addon folder before installing.
 
 <p align="center">
   <img src="http://rlguy.com/blender_flip_fluids/images/install_addon_from_file.jpg" width="600px">
 </p>
 
-3. After installing the addon file, Blender will filter the addons list to only show the FLIP Fluids addon. Click the checkbox next to the title to **_enable the addon_**
+3. After installing the addon file, Blender will filter the addons list to only show the OpenFLIP addon. Click the checkbox next to the title to **_enable the addon_**
 
 <p align="center">
   <img src="http://rlguy.com/blender_flip_fluids/images/enable_addon.jpg" width="600px">
@@ -31,7 +31,7 @@ Only one version of the addon should be installed at a time. If you are updating
 
 1. **_Restart Blender_**. To ensure that the addon uninstalls correctly and without errors, Blender should be restarted after using the addon.
 2. Open the _Blender User Preferences_ menu and select the _Add-ons_ tab (**_File > User Preferences > Add-ons_**)
-3. Search for the FLIP Fluids addon and click the checkbox next to the addon title to disable the addon
+3. Search for the OpenFLIP addon and click the checkbox next to the addon title to disable the addon
 4. Click the **_Remove_** button to remove the addon from Blender
 
 <p align="center">

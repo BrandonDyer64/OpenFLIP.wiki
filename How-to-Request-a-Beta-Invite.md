@@ -1,6 +1,6 @@
-_**NOTE: Applications are now closed. We are no longer accepting applications for the FLIP Fluids Beta program. The FLIP Fluids addon will be available to the public on release (date to be announced).**_
+_**NOTE: Applications are now closed. We are no longer accepting applications for the OpenFLIP Beta program. The OpenFLIP addon will be available to the public on release (date to be announced).**_
 
-Only a limited number of testing slots are available. To become a participant of the **FLIP Fluids** beta, you will need to receive an invite.
+Only a limited number of testing slots are available. To become a participant of the **OpenFLIP** beta, you will need to receive an invite.
 
 ### Tester Requirements
 - A system running a Windows operating system
@@ -10,7 +10,7 @@ Only a limited number of testing slots are available. To become a participant of
 
 ### How to Apply
 
-Send an email to ~~**_flip.fluids.beta[at]gmail.com_**~~ with the subject title _**FLIP Fluids Beta Application**_ and include the following information:
+Send an email to ~~**_flip.fluids.beta[at]gmail.com_**~~ with the subject title _**OpenFLIP Beta Application**_ and include the following information:
 
 <pre>
 <b>GitHub Username:</b>
@@ -40,4 +40,4 @@ Feel free to include any comments, concerns, questions, or just tell us about yo
 
 The third wave of beta invites will be sent through email on **April 3rd** by 1:00pm (-8 GMT). If you do not receive an invite for the third wave, you may still be added to the beta at a later date.
 
-Your beta invitation will include a password protected Dropbox folder that will be used to keep you updated with addon builds and other testing material. A Dropbox account is not required to access the folder. You will also receive a link to download the **FLIP Fluids Test Suite** addon.
+Your beta invitation will include a password protected Dropbox folder that will be used to keep you updated with addon builds and other testing material. A Dropbox account is not required to access the folder. You will also receive a link to download the **OpenFLIP Test Suite** addon.

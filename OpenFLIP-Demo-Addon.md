@@ -1,28 +1,28 @@
-The **FLIP Fluids Demo** addon is a very limited version of the full release addon. The demo will only allow you to run predefined scenes at preset resolutions called _**test cases**_. The demo will still allow you to playback and render your test case simulation. This version of the addon was used during the beta to test the simulator on beta testers' machines and diagnose hardware compatibility issues.
+The **OpenFLIP Demo** addon is a very limited version of the full release addon. The demo will only allow you to run predefined scenes at preset resolutions called _**test cases**_. The demo will still allow you to playback and render your test case simulation. This version of the addon was used during the beta to test the simulator on beta testers' machines and diagnose hardware compatibility issues.
 
-The **FLIP Fluids Demo Addon** may be downloaded [here (**flip_fluids_demo-0.0.4d-Win-OSX-Linux.zip**)](https://www.dropbox.com/s/jy45ac8etfekwtu/flip_fluids_demo-0.0.4d-Win-OSX-Linux.zip?dl=1). 
+The **OpenFLIP Demo Addon** may be downloaded [here (**flip_fluids_demo-0.0.4d-Win-OSX-Linux.zip**)](https://www.dropbox.com/s/jy45ac8etfekwtu/flip_fluids_demo-0.0.4d-Win-OSX-Linux.zip?dl=1). 
 
-The **FLIP Fluids Demo Scenes** may be downloaded [here (**flip_fluids_demo_scenes-0.0.4d.zip**)](https://www.dropbox.com/s/vsvvjyp51xmxcsc/flip_fluids_demo_scenes-0.0.4d.zip?dl=1).
+The **OpenFLIP Demo Scenes** may be downloaded [here (**flip_fluids_demo_scenes-0.0.4d.zip**)](https://www.dropbox.com/s/vsvvjyp51xmxcsc/flip_fluids_demo_scenes-0.0.4d.zip?dl=1).
 
 ## How to Run a Demo Test Case
 
 This guide will detail how to run a demo test case.
 
-### 1. Install the **_FLIP Fluids Demo_** addon
+### 1. Install the **_OpenFLIP Demo_** addon
 
-The **FLIP Fluid Demo** is a specialized version of the addon that will help you run predefined simulation scenes. The demo addon can be found inside the **FLIP Fluids Demo Package**.
+The **OpenFLIP Demo** is a specialized version of the addon that will help you run predefined simulation scenes. The demo addon can be found inside the **OpenFLIP Demo Package**.
 
 [[How to Install/Uninstall the Addon|Addon-Installation-and-Uninstallation]]
 
-_Warning: Only one version of the **FLIP Fluids** addon may be installed at a time. If you currently have another **FLIP Fluids** addon installed, it must first be uninstalled._
+_Warning: Only one version of the **OpenFLIP** addon may be installed at a time. If you currently have another **OpenFLIP** addon installed, it must first be uninstalled._
 
 ### 2. Select a test case scene
 
-Select a test case simulation scene (.blend file) to run. The test case scenes can be found inside the **FLIP Fluids Demo Package**. You will find descriptions of each demo scene [[here|Demo-Scene-Descriptions]].
+Select a test case simulation scene (.blend file) to run. The test case scenes can be found inside the **OpenFLIP Demo Package**. You will find descriptions of each demo scene [[here|Demo-Scene-Descriptions]].
 
 ### 3. Open and run a test case scene
 
-Open the selected test case scene. If the **FLIP Fluids Demo** installed correctly, you should see the test case panel on the right side of the screen under the _Blender Physics Properties_ menu.
+Open the selected test case scene. If the **OpenFLIP Demo** installed correctly, you should see the test case panel on the right side of the screen under the _Blender Physics Properties_ menu.
 
 <table>
 <tr>

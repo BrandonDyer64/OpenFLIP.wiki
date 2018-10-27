@@ -1,4 +1,4 @@
-This page documents the domain settings for the 'FLIP Fluid Advanced' panel.
+This page documents the domain settings for the 'OpenFLIP Advanced' panel.
 
 Parameters
 ---

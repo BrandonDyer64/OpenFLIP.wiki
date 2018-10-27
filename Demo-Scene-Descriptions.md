@@ -1,4 +1,4 @@
-On this page you will find details about the demo scenes included in the [[FLIP Fluids Demo Package|FLIP-Fluids-Demo-Addon]]. After you unzip the demo package, you will find a folder containing all of the demo scenes.
+On this page you will find details about the demo scenes included in the [[OpenFLIP Demo Package|FLIP-Fluids-Demo-Addon]]. After you unzip the demo package, you will find a folder containing all of the demo scenes.
 
 ## cascading_water_feature.blend
 

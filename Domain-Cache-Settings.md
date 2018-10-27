@@ -1,4 +1,4 @@
-This page documents the domain settings for the 'FLIP Fluid Cache' panel.
+This page documents the domain settings for the 'OpenFLIP Cache' panel.
 
 Parameters
 ---

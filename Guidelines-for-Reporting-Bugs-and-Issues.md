@@ -1,4 +1,4 @@
-This document will detail guidelines on how to report bugs and issues found within the **FLIP Fluids** addon. We only support versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids).
+This document will detail guidelines on how to report bugs and issues found within the **OpenFLIP** addon. We only support versions of the addon that have been distributed on the [Blender Market](https://blendermarket.com/products/flipfluids).
 
 To get support for a bug or issue, a bug report must be filed to us either through the Blender Market messaging system or through the [GitHub Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues).
 
@@ -14,7 +14,7 @@ Check the [[Scene Troubleshooting|Scene-Troubleshooting]] document to make sure 
 
 ### Avoid Duplicates
 
-Check the [FLIP Fluids issue tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues) for bugs that have already been reported. Please check both open and closed bugs. You may use [this filter](https://github.com/rlguy/Blender-FLIP-Fluids/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+is%3Aclosed+label%3Abug) to display all bugs that are open or closed.
+Check the [OpenFLIP issue tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues) for bugs that have already been reported. Please check both open and closed bugs. You may use [this filter](https://github.com/rlguy/Blender-FLIP-Fluids/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+is%3Aclosed+label%3Abug) to display all bugs that are open or closed.
 
 ### Simplify
 
@@ -40,7 +40,7 @@ If your bug/issue is related to a scene, you **must** attach a .blend file. Desc
 When submitting a bug report, you must _**always**_ provide the following information in your report:
 
 - **Blender Version:**
-- **FLIP Fluids Version:**
+- **OpenFLIP Version:**
 - **Operating System:**
 - **CPU:**
 - **GFX:**
@@ -49,7 +49,7 @@ When submitting a bug report, you must _**always**_ provide the following inform
 example:
 
 - **Blender Version:** Blender 2.79 (5d8ac9)
-- **FLIP Fluids Version:** 1.0.4
+- **OpenFLIP Version:** 1.0.4
 - **Operating System:** Windows 10
 - **CPU:** Intel i7-7700 @ 3.60GHz
 - **GFX:** GTX 1080, 8GB

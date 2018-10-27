@@ -129,6 +129,6 @@ The most stable way to render large simulations is to render from the command li
 
 ### Export to Alembic cache is not exporting animated meshes
 
-Alembic export is not officially supported in the FLIP Fluids addon. The reason for this is that the Blender Alembic exporter can be buggy and unstable with the large meshes produced by the fluid simulator. The Alembic exporter also does not offer much in terms of customizability, so how the cache is imported into other software may be unpredictable.
+Alembic export is not officially supported in the OpenFLIP addon. The reason for this is that the Blender Alembic exporter can be buggy and unstable with the large meshes produced by the fluid simulator. The Alembic exporter also does not offer much in terms of customizability, so how the cache is imported into other software may be unpredictable.
 
 However, there is a workaround that may help you export the fluid meshes to an Alembic cache. In order for Blender to recognize the fluid object meshes for export (_fluid_surface_, _whitewater_foam_, _whitewater_bubble_, _whitewater_spray_), a modifier must be added to the objects. A modifier which does nothing such as a smooth operator with 0 repeats would be a good choice. The animated meshes can then be exported within Blender (**_Blender > File > Export > Alembic (.abc)_**).

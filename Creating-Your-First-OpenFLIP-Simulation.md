@@ -1,22 +1,22 @@
 ## Introduction
 
-In this guide, you will learn how to create a basic fluid simulation scene using the **FLIP Fluids** addon. In this simple scene, you will learn how to create a FLIP Fluid domain and add an inflow that emits fluid toward an obstacle object.
+In this guide, you will learn how to create a basic fluid simulation scene using the **OpenFLIP** addon. In this simple scene, you will learn how to create a OpenFLIP domain and add an inflow that emits fluid toward an obstacle object.
 
 <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/simple_scene.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/simple_scene.jpg" width="500px"></a></p>
 
-The Blend file (```my_first_simulation.blend```) for this scene can be found in the [[example scenes|Example-Scene-Descriptions]] included with your purchase of the **FLIP Fluids** addon.
+The Blend file (```my_first_simulation.blend```) for this scene can be found in the [[example scenes|Example-Scene-Descriptions]] included with your purchase of the **OpenFLIP** addon.
 
 ### Prerequisites
 
 To follow this guide effectively, you will need:
 - A basic understanding of how to use Blender and its user interface
-- [[An installation of the FLIP Fluids addon|Addon-Installation-and-Uninstallation]]
+- [[An installation of the OpenFLIP addon|Addon-Installation-and-Uninstallation]]
 
-## Creating Your First FLIP Fluid Simulation
+## Creating Your First OpenFLIP Simulation
 
 Lets get started! In this guide, we will mainly be focusing on interacting with the following areas of the Blender user interface:
 1. **The 3D Viewport** - for selecting and manipulating scene objects
-2. **The Physics Properties Panel** - for interacting with the _FLIP Fluids_ simulation settings
+2. **The Physics Properties Panel** - for interacting with the _OpenFLIP_ simulation settings
 
 <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/ui_areas.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/ui_areas.jpg" width="500px"></a></p>
 
@@ -34,12 +34,12 @@ Next, we will create the simulation **Domain** object. The simulation domain is 
 
 1. **Select the default cube**
     * We will use this cube as our domain. If your scene does not have a default cube, create a cube and select it.
-2. **Set this object as a FLIP Fluid object**
-    * In the _**Physics Properties**_ panel, click the _**FLIP Fluid**_ button. This will set the selected object as a FLIP Fluid simulation object.
+2. **Set this object as a OpenFLIP object**
+    * In the _**Physics Properties**_ panel, click the _**OpenFLIP**_ button. This will set the selected object as a OpenFLIP simulation object.
 
 <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/flip_fluid_button.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/flip_fluid_button.jpg" width="250px"></a></p>
 
-3. **Set FLIP Fluid object type to Domain**
+3. **Set OpenFLIP object type to Domain**
     - In the _**Type**_ dropdown list, select _**Domain**_. This will activate the object as a domain object. The physics panel will now contain many panels and settings to control the simulation. We will only need to focus on small number of these settings in this guide.
 
     <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/flip_fluid_type.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/flip_fluid_type.jpg" width="250px"></a></p>
@@ -62,8 +62,8 @@ Next, we will create an **Inflow** object. Inflow objects continuously emit flui
 
     <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/create_icosphere.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/create_icosphere.jpg" width="450px"></a></p>
 
-2. **Set the object as a FLIP Fluid Inflow object**
-    * Similarly to how we created the domain, we will select the icosphere object and then click the _**FLIP Fluid**_ button. This time, instead of setting the type as Domain, we will set the _**Type**_ to _**Inflow**_. The physics panel will now contain settings to configure the inflow object.
+2. **Set the object as a OpenFLIP Inflow object**
+    * Similarly to how we created the domain, we will select the icosphere object and then click the _**OpenFLIP**_ button. This time, instead of setting the type as Domain, we will set the _**Type**_ to _**Inflow**_. The physics panel will now contain settings to configure the inflow object.
 
     <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/create_inflow.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/create_inflow.jpg" width="250px"></a></p>
 
@@ -85,8 +85,8 @@ Next, we will create an **Obstacle** object. Obstacle objects act as solids for 
 
     <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/create_icosphere_obstacle.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/create_icosphere_obstacle.jpg" width="450px"></a></p>
 
-2. **Set the object as a FLIP Fluid Obstacle object**
-    * Similarly to how we created the Inflow, we will select the icosphere object and then click the _**FLIP Fluid**_ button. This time, instead of setting the type as Inflow, we will set the _**Type**_ to _**Obstacle**_. The physics panel will now contain settings to configure the obstacle object. We will just leave these settings as is.
+2. **Set the object as a OpenFLIP Obstacle object**
+    * Similarly to how we created the Inflow, we will select the icosphere object and then click the _**OpenFLIP**_ button. This time, instead of setting the type as Inflow, we will set the _**Type**_ to _**Obstacle**_. The physics panel will now contain settings to configure the obstacle object. We will just leave these settings as is.
 
     <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/create_obstacle.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/create_obstacle.jpg" width="250px"></a></p>
 
@@ -113,7 +113,7 @@ Next, we will run our simulation! This process is called '_baking_'. The simulat
 
     <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/simulation_progress.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/simulation_progress.jpg" width="500px"></a></p>
 
-**Congratulations!** You have just run your first **FLIP Fluids** simulation! It's not perfect and doesn't look too impressive, but this is just a simple example and a good start. In the next section, we will look at ways we can improve our simple simulation scene.
+**Congratulations!** You have just run your first **OpenFLIP** simulation! It's not perfect and doesn't look too impressive, but this is just a simple example and a good start. In the next section, we will look at ways we can improve our simple simulation scene.
 
 ***
 
@@ -129,7 +129,7 @@ Banding artifacts can been seen in the fluid mesh against the obstacle object:
 
 <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/mesh_grid_artifacts.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/mesh_grid_artifacts.jpg" width="250px"></a></p>
 
-These banding artifacts appear because the mesh generator uses a grid to convert particles to a triangle mesh. When thin layers of fluid are against an obstacle, the particles may not show up well on the meshing grid and may make an appearance as these banding artifacts. There are two simple ways that this can be fixed. The following settings are located in the domain settings under the _**FLIP Fluid Surface**_ panel.
+These banding artifacts appear because the mesh generator uses a grid to convert particles to a triangle mesh. When thin layers of fluid are against an obstacle, the particles may not show up well on the meshing grid and may make an appearance as these banding artifacts. There are two simple ways that this can be fixed. The following settings are located in the domain settings under the _**OpenFLIP Surface**_ panel.
 
 - **Increase particle scale to 1.50** - This will increase particle size when meshing. This will make the particles show up better on the meshing grid. This does not take much more time to compute, but your fluid surface may lose some detail or end up looking 'blobby'. 
 - **Increase surface subdivision level to 1** - This will create a finer mesh grid and generate a higher quality fluid mesh. This will take more time to compute and increase the mesh filesizes.
@@ -140,7 +140,7 @@ As you can see, the mesh banding artifacts have disappeared! Remember to re-bake
 
 ### Increase simulation detail
 
-Our simple example is quick to compute, but has a low level of detail and does not look very impressive. Increasing the simulation detail can create more interesting and accurate splashes and take your simulation to another level! The amount of detail in your simulation can be controlled by adjusting the simulation **Resolution** setting. This setting is located in the domain settings under the _**FLIP Fluid Simulation**_ panel.
+Our simple example is quick to compute, but has a low level of detail and does not look very impressive. Increasing the simulation detail can create more interesting and accurate splashes and take your simulation to another level! The amount of detail in your simulation can be controlled by adjusting the simulation **Resolution** setting. This setting is located in the domain settings under the _**OpenFLIP Simulation**_ panel.
 
 <p align="center"><a href="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/resolution_setting.jpg" target="_blank"><img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/resolution_setting.jpg" width="350px"></a></p>
 
@@ -152,4 +152,4 @@ The following image is an example of the fluid with _**Resolution**_ set to **20
 
 ***
 
-This concludes the guide on creating your first **FLIP Fluids** simulation! There are many more simulation settings that can be used to customise and fine-tune the look and behaviour of your fluid. With this guide, we have barely scraped the surface! There is much more to learn, so visit the [Documentation and Wiki](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/wiki) to see more of what the **FLIP Fluids** addon can do!
+This concludes the guide on creating your first **OpenFLIP** simulation! There are many more simulation settings that can be used to customise and fine-tune the look and behaviour of your fluid. With this guide, we have barely scraped the surface! There is much more to learn, so visit the [Documentation and Wiki](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/wiki) to see more of what the **OpenFLIP** addon can do!

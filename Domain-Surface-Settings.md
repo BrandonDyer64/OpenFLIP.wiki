@@ -1,4 +1,4 @@
-This page documents the domain settings for the 'FLIP Fluid Surface' panel.
+This page documents the domain settings for the 'OpenFLIP Surface' panel.
 
 Parameters
 ---

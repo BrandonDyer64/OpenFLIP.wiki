@@ -1,6 +1,6 @@
 <sub><b><i>Notice: As of August 7th, 2018 there will be a hold placed on proposing feature requests. This hold will be lifted once we finish working through some of the current popular feature requests. Feature requests at this time will not be accepted. Thank you for your patience.</i></b></sub>
 
-This document will detail guidelines on how to make a feature request for the **FLIP Fluids** addon. If you have an idea for a useful feature, or would like something changed within the addon, please let us know!
+This document will detail guidelines on how to make a feature request for the **OpenFLIP** addon. If you have an idea for a useful feature, or would like something changed within the addon, please let us know!
 
 To make a feature request, you must contact us through the Blender Market messaging system.
 
@@ -10,7 +10,7 @@ The following guidelines will give you some tips for how to present a feature re
 
 ### Avoid Duplicates
 
-Before making a feature request, check the [FLIP Fluids Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues) on GitHub to make sure that your request does not already exist. Please check both open and closed feature requests. You may use [this filter](https://github.com/rlguy/Blender-FLIP-Fluids/issues?q=is%3Aissue+label%3Afeature+is%3Aopen) to view all feature requests that are open or closed.
+Before making a feature request, check the [OpenFLIP Issue Tracker](https://github.com/rlguy/Blender-FLIP-Fluids/issues) on GitHub to make sure that your request does not already exist. Please check both open and closed feature requests. You may use [this filter](https://github.com/rlguy/Blender-FLIP-Fluids/issues?q=is%3Aissue+label%3Afeature+is%3Aopen) to view all feature requests that are open or closed.
 
 If you are interested in a feature request that is already listed on the issue tracker, feel free to comment or react with a 'thumbs up' emoji! This will let us know what features are in demand and what we should begin to add next. 
 
@@ -24,7 +24,7 @@ If you are interested in a feature request that is already listed on the issue t
 ### Your feature may not be accepted
 
 You may have an idea for a great feature, but there could be reasons why we would have to reject your request:
-- The feature may be outside of what is possible in Blender. The FLIP Fluids simulator is implemented as a Blender addon. As an addon, there may be certain limitations that would make the feature infeasible to implement.
+- The feature may be outside of what is possible in Blender. The OpenFLIP simulator is implemented as a Blender addon. As an addon, there may be certain limitations that would make the feature infeasible to implement.
 - The feature may be outside of what is possible in the simulator. The possibility of adding a certain feature may be limited by what can be done in the simulation engine or the FLIP simulation method.
-- The feature may be outside of the project scope. A feature may require too large of a change to the project for us to implement. The FLIP Fluids addon is managed by a small team with just a single programmer. Large or ambitious features may require too much time and resources for us to reasonably implement.
-- There may not be enough demand for the feature. The feature may help you in your project, but we may have to reject the request if the feature has too specific of a use case and would not be useful to others. The FLIP Fluids addon is full of functionality containing many settings and we would not want to further complicate the interface with additional buttons/parameters that we would not expect to be utilized by our users.
+- The feature may be outside of the project scope. A feature may require too large of a change to the project for us to implement. The OpenFLIP addon is managed by a small team with just a single programmer. Large or ambitious features may require too much time and resources for us to reasonably implement.
+- There may not be enough demand for the feature. The feature may help you in your project, but we may have to reject the request if the feature has too specific of a use case and would not be useful to others. The OpenFLIP addon is full of functionality containing many settings and we would not want to further complicate the interface with additional buttons/parameters that we would not expect to be utilized by our users.

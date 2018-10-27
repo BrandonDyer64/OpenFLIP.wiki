@@ -1,6 +1,6 @@
-This document will detail the current state of the FLIP Fluids motion blur feature. As of version **1.0.3**, motion blur rendering is experimental and has not yet undergone extensive testing.
+This document will detail the current state of the OpenFLIP motion blur feature. As of version **1.0.3**, motion blur rendering is experimental and has not yet undergone extensive testing.
 
-At this moment, the Blender Python API does not offer a simple method to send motion blur data to cycles for rendering. FLIP Fluids motion blur support was implemented using the following workaround:
+At this moment, the Blender Python API does not offer a simple method to send motion blur data to cycles for rendering. OpenFLIP motion blur support was implemented using the following workaround:
 
 > The feature works by having the simulator export speed vector data for each vertex of the mesh. In the addon, a shapekey is added to the next frame of the fluid using the exported vector data so that the mesh can _transform_ into the shape of the next frame and this is what Cycles uses to render motion blur for the fluid surface.
 

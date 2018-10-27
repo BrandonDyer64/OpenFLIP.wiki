@@ -1,11 +1,11 @@
-On this page you will find details about the example scenes included with the **FLIP Fluids** addon. You may download the example scenes from the **FLIP Fluids** Blender Market page after purchasing the addon. Some scenes include full render setups including textures. Minimal versions of the scenes without textures are also available for download.
+On this page you will find details about the example scenes included with the **OpenFLIP** addon. You may download the example scenes from the **OpenFLIP** Blender Market page after purchasing the addon. Some scenes include full render setups including textures. Minimal versions of the scenes without textures are also available for download.
 
 ## my_first_simulation.blend
 
 <table>
 <tr>
 <td width="60%" valign="top">
-The simple scene used in the [[Creating Your First FLIP Fluids Simulation|Creating-Your-First-FLIP-Fluids-Simulation]] guide. An inflow emits fluid towards an obstacle.
+The simple scene used in the [[Creating Your First OpenFLIP Simulation|Creating-Your-First-FLIP-Fluids-Simulation]] guide. An inflow emits fluid towards an obstacle.
 </td>
 <td width="60%" valign="top">
 <img src="http://rlguy.com/blender_flip_fluids/images/first_simulation_guide/simple_scene.jpg">
