@@ -1,0 +1,67 @@
+**Inflow** objects are emit fluid into the domain continuously. Inflow objects must be Blender mesh objects and must be [[Manifold|Manifold-Meshes]] in order to work correctly and predictably within the FLIP Fluids simulator. If the mesh object is animated, the mesh must not change topology between frames. This means that the mesh vertices are always connected to the same neighbouring vertices.
+
+Parameters
+---
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enabled</sub></b></td>
+    <td align="left"  width="600px"><sub>Whether the object is active and emitting fluid into the simulation domain.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Substep Emissions</sub></b></td>
+    <td align="left"  width="600px"><sub>Number of times fluid is emitted from the inflow per simulation substep. Increase to reduce stuttering fluid artifacts with fast moving keyframed/animated inflow objects.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Inflow Velocity Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>The method in which the velocity of the emitted fluid will be set.<br>
+<b>Manual</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Set the inflow velocity vector manually.<br>
+<b>Target</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Set the inflow velocity vector towards a target object.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Inflow Velocity</sub></b></td>
+    <td align="left"  width="600px"><sub>The inflow velocity vector (in m/s). This setting is only available if the <b>Inflow Velocity Mode</b> is set to <b>Manual</b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Inflow Speed</sub></b></td>
+    <td align="left"  width="600px"><sub>The inflow fluid speed towards the target object (in m/s). This setting is only available if the <b>Inflow Velocity Mode</b> is set to <b>Target</b>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Target Object</sub></b></td>
+    <td align="left"  width="600px"><sub>The target object that will be used to calculate the fluid velocity direction.
+ This setting is only available if the <b>Inflow Velocity Mode</b> is set to <b>Target</b>.<br>
+<b><i>Notes:</i></b> Target objects may be located outside of the simulation domain. <i>Empty</i> objects may be used as target objects. If the target object has non-zero size, the fluid velocity will be directed towards the center of the target bounding box.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Export Animated Target</sub></b></td>
+    <td align="left"  width="600px"><sub>Export the target object mesh as an animated one. This setting is only available if the <b>Inflow Velocity Mode</b> is set to <b>Target</b>.<br>
+<b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Add Object Velocity to Inflow</sub></b></td>
+    <td align="left"  width="600px"><sub>Add the object velocity to the inflow fluid velocity. The object mesh must be rigid (non-deformable) for this option to work correctly.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Object Velocity Influence</sub></b></td>
+    <td align="left"  width="600px"><sub>Amount of velocity that is added to the inflow fluid. A value of 1.0 is normal, less than 1.0 will dampen the velocity, greater than 1.0 will exaggerate the velocity, negative values will reverse velocity direction. This setting is only available if the <b>Add Object Velocity to Inflow</b> setting is enabled.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Mesh Type</sub></b></td>
+    <td align="left"  width="600px"><sub>Type of mesh used for the inflow object. Used for calculating object velocities. This setting is only available if the <b>Add Object Velocity to Inflow</b> setting is enabled.<br>
+	<b>Rigid</b><br>
+	&nbsp;&nbsp;&nbsp;&nbsp;Mesh shape does not change/deform during the animation.<br>
+	<b>Deformable</b><br>
+	&nbsp;&nbsp;&nbsp;&nbsp;Mesh shape changes/deforms during the animation. Slower to calculate, only use if really necessary.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Constrain Fluid Velocity</sub></b></td>
+    <td align="left"  width="600px"><sub>Force fluid inside of the inflow to match the inflow emission velocity. Enabling this option will allow an inflow to push around fluid when submerged and can also be used to fill up a tank when submerged. Setting low fluid velocity values will have the effect of slowing down fluid emission. [[See additional notes|Inflow-Constrain-Fluid-Velocity-Additional-Notes]] for applications of this setting.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Export Animated Mesh</sub></b></td>
+    <td align="left"  width="600px"><sub>Export the inflow object mesh as an animated one.<br>
+<b><i>TIP:</i></b> Animated objects can be slower to export, so use this option only if necessary, such as for armatures or parented objects. Objects with keyframed position/rotation/scale do not require this option to be enabled.</sub></td>
+  </tr>
+</table>

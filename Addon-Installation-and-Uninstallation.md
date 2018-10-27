@@ -1,0 +1,53 @@
+## Installing the Addon
+
+These instructions will detail how to install the [Blender Market](https://www.blendermarket.com/products/flipfluids) version of the FLIP Fluids addon. The latest version of the FLIP Fluids installation file can be found in the _Orders_ section of your Blender Market account.
+
+Only one version of the addon should be installed at a time. If you are updating the addon to a new version, the previous version must be first [[uninstalled|Addon-Installation-and-Uninstallation#uninstalling-the-addon]].
+
+The easiest way to install the FLIP Fluids addon is to do so through directly through Blender:
+
+1. Open the _Blender User Preferences_ menu and select the _Add-ons_ tab (**_File > User Preferences > Add-ons_**)
+2. Click the **_Install Add-on from File..._** button at the bottom of the _Add-ons_ menu. This will open a file menu where you can select the FLIP Fluids addon file. If your browser automatically extracts .zip files, you will need to re-compress the addon folder before installing.
+
+<p align="center">
+  <img src="http://rlguy.com/blender_flip_fluids/images/install_addon_from_file.jpg" width="600px">
+</p>
+
+3. After installing the addon file, Blender will filter the addons list to only show the FLIP Fluids addon. Click the checkbox next to the title to **_enable the addon_**
+
+<p align="center">
+  <img src="http://rlguy.com/blender_flip_fluids/images/enable_addon.jpg" width="600px">
+</p>
+
+5. Click the **_Save User Settings_** button to save your addon preferences.
+
+<p align="center">
+  <img src="http://rlguy.com/blender_flip_fluids/images/addon_save_user_settings.jpg" width="600px">
+</p>
+
+## Uninstalling the Addon
+
+Only one version of the addon should be installed at a time. If you are updating the addon to a new version, the previous version must be first uninstalled. The easiest way to uninstall the addon is to do do directly through Blender:
+
+1. **_Restart Blender_**. To ensure that the addon uninstalls correctly and without errors, Blender should be restarted after using the addon.
+2. Open the _Blender User Preferences_ menu and select the _Add-ons_ tab (**_File > User Preferences > Add-ons_**)
+3. Search for the FLIP Fluids addon and click the checkbox next to the addon title to disable the addon
+4. Click the **_Remove_** button to remove the addon from Blender
+
+<p align="center">
+  <img src="http://rlguy.com/blender_flip_fluids/images/remove_addon.jpg" width="600px">
+</p>
+
+5. Click the **_Save User Settings_** button in the lower left area of the addon menu to save your addon preferences.
+
+_Note: If you are updating the addon to a new version, Blender should be restarted after uninstalling the previous version. This will ensure that all loaded scripts from the previous version are properly unloaded and do not cause any conflicts with the new version._
+
+## Troubleshooting
+
+#### When I start a simulation, I get an "_Unable to load library: pyfluid_" or "_blender.exe - Bad Image_" error. What do I do?
+
+Some users have reported encountering these errors after clicking the _Bake_ button. This error means that the addon was not able to load the fluid engine library. So far, 100% of these cases have been solved by reinstalling/updating graphics drivers (see issue [#6](https://github.com/rlguy/Blender-FLIP-Fluids-Beta/issues/6)). Please let us know if this fix does not work for you.
+
+#### When uninstalling the addon, I get a "_[WinError 5]_ Access is Denied" error. What do I do?
+
+This error means that the fluid engine is in use and Blender is unable to remove it. Simply restart Blender and try again.

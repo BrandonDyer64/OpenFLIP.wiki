@@ -1,0 +1,111 @@
+This page documents the domain settings for the 'FLIP Fluid Display Settings' panel.
+
+Parameters
+---
+
+The **Enable Fluid Particle Debugging** and **Enable Obstacle Debugging** parameters in this panel must be set **before** baking for changes in the simulation to take effect.
+
+### Grid Display Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Display Grid</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable to visualize the domain simulation or meshgrid.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Grid Display Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>The type of grid to display in the viewport.<br>
+<b>Simulation Grid</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display the domain simulation grid.<br>
+<b>Final Mesh Grid</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display the final quality domain mesh grid.<br>
+<b>Preview Mesh Grid</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Display the preview quality domain mesh grid.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Draw Scale</sub></b></td>
+    <td align="left"  width="600px"><sub>The number of grid cells that a single viewport grid cell represents. For example, if set to 1, the viewport will display a 1:1 mapping of grid cells. If set to 2, each viewport grid cell will represent a 2x2x2 block of grid cells. If set to 3, each viewport grid cell will represent s 3x3x3 block of grid cells.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Grids</sub></b></td>
+    <td align="left"  width="600px"><sub>Select which of the X/Y/Z grids are displayed in the viewport.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Grid Colors</sub></b></td>
+    <td align="left"  width="600px"><sub>Display colors of the X/Y/Z grids.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Grid Offsets</sub></b></td>
+    <td align="left"  width="600px"><sub>The axis draw offsets of each X/Y/Z grid.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Snap Offsets to Grid</sub></b></td>
+    <td align="left"  width="600px"><sub>If enabled, each of the X/Y/Z grids will be drawn so that they are aligned to the domain grid cell locations.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Display Bounds</sub></b></td>
+    <td align="left"  width="600px"><sub>Display the true bounds of the domain. The outside of the domain object is coated with a thin solid layer. The thickness of this layer depends on the domain resolution. Enabling this option will visualize the actual bounds of the domain fluid region.<br><b>TIP:</b> This visualization is useful for setting an object as a ground/floor for rendering.</sub></td>
+  </tr>
+</table>
+
+### Fluid Particle Display Settings
+
+**_TIP:_** If enabling fluid particle debugging, the fluid surface will block your view of the fluid particles. Hide the fluid surface object, or set the object draw type to _wireframe_ to get a better view of the particles.
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Fluid Particle Debugging</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable simulator to export fluid particle data and to visualize and debug problems with fluid particles. This setting must be enabled before baking a fluid simulation.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Low Color Speed</sub></b></td>
+    <td align="left"  width="600px"><sub>The low speed value used for visualizing fluid particle velocities. Speed units are in <i>m/s</i>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>High Color Speed</sub></b></td>
+    <td align="left"  width="600px"><sub>The high speed value used for visualizing fluid particle velocities. Speed units are in <i>m/s</i>.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Low Speed Color</sub></b></td>
+    <td align="left"  width="600px"><sub>The colour to be used for visualizing low speed fluid particles.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>High Speed Color</sub></b></td>
+    <td align="left"  width="600px"><sub>The colour to be used for visualizing high speed fluid particles.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Gradient Mode</sub></b></td>
+    <td align="left"  width="600px"><sub>The type of gradient to use for visualizing fluid particle velocities.<br>
+<b>No Gradient</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Do not interpolate between colours. Fluid particles with speed less than the<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;<b>High Color Speed</b> value will be drawn with the <b>Low Speed Color</b>. Fluid particles<br>
+&nbsp;&nbsp;&nbsp;&nbsp;with speed greater than or equal to the <b>Low Color Speed</b> value will be drawn<br>
+&nbsp;&nbsp;&nbsp;&nbsp;with the <b>High Speed Color</b>.<br>
+<b>RGB Gradient</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Interpolate between colours in the RGB colourspace.<br>
+<b>HSV Gradient</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Interpolate between colours in the HSV colourspace.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Particle Size</sub></b></td>
+    <td align="left"  width="600px"><sub>Draw size of the fluid particles.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Draw Bounds</sub></b></td>
+    <td align="left"  width="600px"><sub>If an object is set for this parameter, only draw fluid particles that are inside of the object's axis-aligned bounding box.</sub></td>
+  </tr>
+</table>
+
+### Misc. Debug Settings
+
+<table>
+  <tr>
+    <td align="right" width="200"><b><sub>Enable Obstacle Debugging</sub></b></td>
+    <td align="left"  width="600px"><sub>Enable simulator to export obstacle data and to visualize and debug problems with obstacle. This setting must be enabled before baking a fluid simulation.<br>
+<b><i>TIP:</i></b> If enabling obstacle debugging, the obstacle objects will block the view of the obstacle visualization. Hide the obstacle objects to get a better view of the debug visualization.</sub></td>
+  </tr>
+  <tr>
+    <td align="right" width="200"><b><sub>Display Console Output</sub></b></td>
+    <td align="left"  width="600px"><sub>Display simulation info and progress in the Blender system console.</sub></td>
+  </tr>
+</table>
